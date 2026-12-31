@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Thực tập Kỹ thuật In — Vũ Văn Công (23147003)</title>
+  <meta name="description" content="Portfolio Thực tập Tốt nghiệp ngành Công nghệ Kỹ thuật In (HCMUTE) — Vũ Văn Công (23147003). Tổng hợp thực tiễn từ Công ty TNHH Y&J Vina, Công ty TNHH Multi-Color Việt Nam (MCC Label) và Xưởng Khoa In & Truyền thông." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Dải kiểm tra màu CMYK & Gray Balance đặc trưng ngành In -->
+  <div class="color-control-strip" aria-hidden="true">
+    <span class="strip-c100"></span>
+    <span class="strip-c75"></span>
+    <span class="strip-m100"></span>
+    <span class="strip-m75"></span>
+    <span class="strip-y100"></span>
+    <span class="strip-y75"></span>
+    <span class="strip-k100"></span>
+    <span class="strip-g75"></span>
+    <span class="strip-g50"></span>
+    <span class="strip-g25"></span>
+    <span class="strip-r"></span>
+    <span class="strip-g"></span>
+    <span class="strip-b"></span>
+  </div>
+
+  <!-- Thanh điều hướng & Công cụ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-mark">
+        <span class="reg-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span>VŨ VĂN CÔNG · 23147003</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#hien-tai"><span data-lang="vi">Hiện tại</span><span data-lang="en">Now</span></a>
+        <a href="#ky-nang"><span data-lang="vi">Kỹ năng</span><span data-lang="en">Skills</span></a>
+        <a href="#kinh-nghiem"><span data-lang="vi">Thực tập</span><span data-lang="en">Internships</span></a>
+        <a href="#minh-chung"><span data-lang="vi">Thực hành CAR</span><span data-lang="en">CAR Evidence</span></a>
+        <a href="#tien-trinh"><span data-lang="vi">Tiến trình</span><span data-lang="en">Timeline</span></a>
+        <a href="#kpi"><span data-lang="vi">KPI &amp; Đề xuất</span><span data-lang="en">KPIs</span></a>
+        <a href="#tai-lieu"><span data-lang="vi">Tài liệu &amp; QR</span><span data-lang="en">Docs &amp; QR</span></a>
+      </nav>
+
+      <div class="toolbar-actions">
+        <button type="button" class="btn-tool" id="btnEdit" title="Nhấp vào văn bản bất kỳ để chỉnh sửa trực tiếp">
+          ✏️ <span data-lang="vi">Sửa nhanh</span><span data-lang="en">Quick Edit</span>
+        </button>
+        <button type="button" class="btn-tool" id="btnLang">🌐 English</button>
+        <button type="button" class="btn-tool btn-tool-primary" data-action="print">
+          🖨️ <span data-lang="vi">Xuất PDF</span><span data-lang="en">Export PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Thanh thông báo khi bật chế độ Sửa nhanh -->
+  <div class="edit-banner" id="editBanner">
+    <div class="edit-banner-inner">
+      <span>
+        <strong>Chế độ Sửa nhanh đang bật:</strong> Nhấp trực tiếp vào nội dung có viền nét đứt để chỉnh sửa.
+      </span>
+      <div class="edit-banner-btns">
+        <button type="button" class="btn-mini save" id="btnExportHtml">💾 Tải file index.html đã lưu</button>
+        <button type="button" class="btn-mini" id="btnResetEdits">↺ Khôi phục mặc định</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MỤC 1, 2, 3: ẢNH & TIÊU ĐỀ NGHỀ · GIỚI THIỆU NGẮN (PITCH) · LIÊN HỆ
+       ===================================================================== -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="avatar-card">
+        <div class="avatar-frame">
+          <img src="./assets/avatar.png" alt="Ảnh chân dung Vũ Văn Công" />
+        </div>
+        <span class="student-badge" data-editable="true">HCMUTE · MSSV: 23147003</span>
+      </div>
+
+      <div>
+        <div class="hero-eyebrow">
+          <span>●</span>
+          <span data-lang="vi">KHOA IN VÀ TRUYỀN THÔNG · ĐH SƯ PHẠM KỸ THUẬT TP.HCM (KHÓA 2023)</span>
+          <span data-lang="en">FACULTY OF GRAPHIC ARTS &amp; MEDIA · HCMUTE (COHORT 2023)</span>
+        </div>
+
+        <h1 class="hero-name" data-editable="true">VŨ VĂN CÔNG</h1>
+
+        <p class="hero-title" data-editable="true">
+          <span data-lang="vi">Thực tập sinh Kỹ thuật In — Kiểm soát Chất lượng (IQC / IPQC / FQC), Quản lý Màu &amp; Sản xuất Bao bì – Nhãn mác</span>
+          <span data-lang="en">Printing Engineering Intern — Quality Control (IQC / IPQC / FQC), Color Measurement &amp; Label/Packaging Production</span>
+        </p>
+
+        <!-- Định hướng nghề nghiệp từ Mục 9.3 - 9.4 báo cáo thực tập -->
+        <div class="role-pills" aria-label="Định hướng phát triển nghề nghiệp">
+          <span class="role-pill highlight">Định hướng: QA/QC Engineer</span>
+          <span class="role-pill highlight">Color Specialist</span>
+          <span class="role-pill">Print Quality Auditor</span>
+          <span class="role-pill">R&amp;D Vật liệu Bao bì</span>
+          <span class="role-pill">Packaging Management</span>
+        </div>
+
+        <!-- Mục 2: Giới thiệu ngắn (4 câu tổng hợp đúng 3 báo cáo thực tập) -->
+        <div class="hero-pitch" data-editable="true">
+          <span data-lang="vi">
+            Tôi là sinh viên năm cuối ngành Công nghệ Kỹ thuật In (HCMUTE), đã hoàn thành học phần thực hành chuyên ngành trên máy Offset <strong>Komori Enthrone 29</strong> tại xưởng Khoa và trải qua hai đợt thực tập công nghiệp tại <strong>Công ty TNHH Y&amp;J Vina</strong> (12 tuần — bao bì hộp giấy Offset) cùng <strong>Công ty TNHH Multi-Color Việt Nam – MCC Label</strong> (7 tuần — nhãn cuộn Flexo kết hợp In lụa &amp; hoàn thiện Inline). Tại doanh nghiệp, tôi được trực tiếp thực hành đo kiểm cơ lý giấy carton sóng đầu vào (<code>BST, ECT, FCT, độ ẩm</code>), hỗ trợ QA kiểm soát màu bằng máy <strong>X-Rite eXact</strong> theo chuẩn <strong>GMI / ISO 12647-2</strong>, kiểm tra công đoạn cấn bế theo Maquette, đồng thời khảo sát dây chuyền <strong>Gallus Labelmaster 440 – Brotech FS 520</strong> và lập lưu đồ kiểm soát chất lượng nhãn cuộn theo chuẩn <strong>ISO 12647-6 / Idealliance G7</strong>. Tôi luôn nhìn nhận rõ ranh giới giữa những kỹ năng đã thực hành được với những điểm cần tiếp tục trau dồi tại hiện trường. Mục tiêu của tôi sau tốt nghiệp là làm việc ở vị trí Kỹ thuật viên QA/QC hoặc Kỹ thuật sản xuất, tiến tới phát triển sâu theo hướng <strong>Kỹ sư QA, R&amp;D vật liệu, Color Specialist và Quản lý kỹ thuật bao bì – nhãn mác</strong>.
+          </span>
+          <span data-lang="en">
+            I am a final-year Printing Engineering Technology student at HCMUTE, having completed advanced pressroom training on a <strong>Komori Enthrone 29</strong> offset press and two industrial internships at <strong>Y&amp;J Vina Co., Ltd.</strong> (12 weeks — sheetfed offset folding cartons) and <strong>Multi-Color Vietnam – MCC Label</strong> (7 weeks — narrow-web inline Flexo &amp; rotary screen roll labels). My practical exposure covers incoming corrugated paper physical testing (<code>BST, ECT, FCT, moisture</code>), assisting GMI / ISO 12647-2 press-side color checks with <strong>X-Rite eXact</strong>, die-cutting QC against 1:1 maquettes, and mapping production/QC flowcharts on <strong>Gallus Labelmaster 440 &amp; Brotech FS 520</strong> lines under ISO 12647-6 / Idealliance G7. Upon graduation, I aim to start in Packaging/Label QA/QC or Production Engineering and develop into a specialized <strong>QA Engineer, Packaging R&amp;D Engineer, Color Specialist, and Print Quality Auditor</strong>.
+          </span>
+        </div>
+
+        <!-- Mục 3: Thông tin liên hệ -->
+        <div class="contact-strip">
+          <a class="contact-item" href="mailto:cong1142005@gmail.com">
+            <span>✉️</span>
+            <span data-editable="true">cong1142005@gmail.com</span>
+          </a>
+          <a class="contact-item" href="tel:0385471901">
+            <span>📞</span>
+            <span data-editable="true">0385 471 901</span>
+          </a>
+          <span class="contact-item">
+            <span>📍</span>
+            <span data-editable="true">
+              <span data-lang="vi">P. Tăng Nhơn Phú A, TP. Thủ Đức, TP.HCM (Thực tập tại Thuận An, Bình Dương)</span>
+              <span data-lang="en">Thu Duc City, HCMC (Internships in Thuan An, Binh Duong)</span>
+            </span>
+          </span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./CV_Vũ Văn Công_23147003.pdf" download>
+            ⬇️ <span data-lang="vi">Tải CV Gốc (PDF)</span><span data-lang="en">Download CV (PDF)</span>
+          </a>
+          <button type="button" class="btn btn-outline-light" data-action="print">
+            📄 <span data-lang="vi">In / Lưu Portfolio ra PDF</span><span data-lang="en">Save Portfolio as PDF</span>
+          </button>
+          <a class="btn btn-outline-light" href="#minh-chung">
+            🖼️ <span data-lang="vi">Xem 4 Minh chứng Thực hành (CAR)</span><span data-lang="en">View 4 CAR Evidences</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dải 4 chỉ số thực tế từ 3 báo cáo -->
+  <div class="container metrics-bar">
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <span class="metric-value" data-editable="true">19 Tuần + Xưởng</span>
+        <span class="metric-label">
+          <span data-lang="vi">12 tuần tại <strong>Y&amp;J Vina</strong>, 7 tuần tại <strong>MCC Label</strong> &amp; Xưởng Khoa HCMUTE</span>
+          <span data-lang="en">12 wks at <strong>Y&amp;J Vina</strong>, 7 wks at <strong>MCC Label</strong> &amp; HCMUTE Press Lab</span>
+        </span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-editable="true">Offset &amp; Flexo</span>
+        <span class="metric-label">
+          <span data-lang="vi">Komori Enthrone 29 / GL 40 / Mitsubishi 5F &amp; Gallus Labelmaster 440</span>
+          <span data-lang="en">Sheetfed Offset carton presses &amp; inline narrow-web Flexo label press</span>
+        </span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-editable="true">IQC · IPQC · FQC</span>
+        <span class="metric-label">
+          <span data-lang="vi">Đo cơ lý giấy (DRK-113/109, HT-904), X-Rite eXact, QC bế &amp; chia cuộn</span>
+          <span data-lang="en">Substrate lab testing, X-Rite eXact color checks &amp; finishing QC</span>
+        </span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-value" data-editable="true">GMI · G7 · ISO</span>
+        <span class="metric-label">
+          <span data-lang="vi">Tiếp cận hệ dung sai GMI (ISO 12647-2) &amp; Idealliance G7 (ISO 12647-6)</span>
+          <span data-lang="en">Practical exposure to GMI (Offset) &amp; Idealliance G7 (Flexo) tolerances</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ===================================================================
+         HIỆN TẠI ĐANG TẬP TRUNG HỌC GÌ (NOW — BÁO CÁO MCC 23/11 – 07/01)
+         =================================================================== -->
+    <section class="section" id="hien-tai" style="padding-top:0.4rem">
+      <div class="now-box">
+        <div class="now-head">
+          <div class="now-title-wrap">
+            <span class="now-pulse" aria-hidden="true"></span>
+            <h2 class="now-title">
+              <span data-lang="vi">Hiện tại đang tập trung hoàn thiện gì (Now)</span>
+              <span data-lang="en">Current Focus &amp; Active Learning (Now)</span>
+            </h2>
+          </div>
+          <span class="now-period" data-editable="true">23/11/2026 – 07/01/2027 · Công ty TNHH Multi-Color Việt Nam (MCC Label)</span>
+        </div>
+
+        <ul class="now-list" data-editable="true">
+          <li>
+            <span data-lang="vi"><strong>Khảo sát hiện trường &amp; chuẩn hóa lưu đồ quy trình nhãn cuộn:</strong> Bám sát phân xưởng in MCC Label (VSIP 1, Bình Dương) dưới sự hướng dẫn của anh Nguyễn Văn Quý để phân tích luồng vận hành khép kín từ chế bản Photopolymer, in Flexo – In lụa – Cold Foil trực tuyến trên máy <strong>Gallus Labelmaster 440</strong> đến bế demi, xả rìa Matrix và tua kiểm chia cuộn trên máy <strong>Brotech FS 520</strong>.</span>
+            <span data-lang="en"><strong>Shop-floor observation &amp; process flowcharting at MCC Label:</strong> Studying end-to-end roll-label workflows across Photopolymer prepress, inline Flexo/Rotary Screen/Cold Foil on <strong>Gallus Labelmaster 440</strong>, and slitting/inspection on <strong>Brotech FS 520</strong>.</span>
+          </li>
+          <li>
+            <span data-lang="vi"><strong>Hệ thống hóa vật liệu nhãn PSL/IML &amp; vật tư Flexo:</strong> Tổng hợp đặc tính kỹ thuật của 9 nhóm vật liệu nhãn (decal giấy FSC, PP Clear, PP Silver đế màng tái chế <code>rPET 23 µm</code>, màng PE, màng <code>IML PP 75 µm</code>), 5 hệ <strong>Varnish UV</strong> (tiêu chuẩn, chống trầy <code>Low-COF</code>, nổi 3D <code>Tactile</code>, kháng hóa chất, chống tĩnh điện) và 5 mã màu băng keo dán bản <code>tesa® Softprint 380 µm</code>.</span>
+            <span data-lang="en"><strong>Cataloging PSL/IML substrates &amp; Flexo consumables:</strong> Documenting 9 label substrate families (including <code>23 µm rPET</code> liner &amp; <code>75 µm IML</code>), 5 UV OPV systems, and 5 color-coded <code>tesa® Softprint 380 µm</code> plate mounting tapes.</span>
+          </li>
+          <li>
+            <span data-lang="vi"><strong>Tổng kết báo cáo Thực tập Tốt nghiệp (GVHD: ThS. Chế Quốc Long):</strong> Đối chiếu phương pháp kiểm soát chất lượng giữa <strong>In hộp giấy Offset (GMI – Y&amp;J Vina)</strong> và <strong>In nhãn cuộn Flexo (Idealliance G7 – MCC Label)</strong> để hoàn thiện hồ sơ tốt nghiệp.</span>
+            <span data-lang="en"><strong>Finalizing Graduation Internship Dossier (Advisor: M.Sc. Che Quoc Long):</strong> Comparing quality assurance systems between sheetfed Offset cartons (GMI) and narrow-web Flexo labels (Idealliance G7).</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 4: KỸ NĂNG CHUYÊN MÔN (Không dùng thanh %, đúng thiết bị 3 báo cáo)
+         =================================================================== -->
+    <section class="section" id="ky-nang">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 04 · KỸ NĂNG CHUYÊN MÔN &amp; THIẾT BỊ THỰC TẾ</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Năng lực Thực hành &amp; Kiến thức Kỹ thuật Ngành In</span>
+            <span data-lang="en">Practical Instruments, Technologies &amp; Standards</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Phân định rõ những thiết bị đã trực tiếp thao tác và những dây chuyền học qua khảo sát hiện trường</span>
+          <span data-lang="en">Clearly distinguishing hands-on instrument operation from high-speed line observation</span>
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Nhóm 1: Đo kiểm màu sắc & thiết bị quang học -->
+        <div class="skill-group">
+          <div class="skill-group-head">
+            <h3 class="skill-group-title">
+              <span class="pillar-dot" style="background:#009fe3"></span>
+              <span data-lang="vi">Đo kiểm Màu sắc &amp; Quang phổ (Color Control)</span>
+              <span data-lang="en">Colorimetry &amp; Optical Quality Instruments</span>
+            </h3>
+          </div>
+
+          <div class="skill-rows">
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Vận hành máy đo màu quang phổ cầm tay <strong>X-Rite eXact</strong> (hình học <code>0°/45°</code>, nguồn sáng <code>D50 / 2°</code>, chế độ <code>M1/M0</code>) để đo <code>CIE L*a*b*</code>, <code>ΔE00</code> và mật độ mực <code>Density Status T</code>.</span>
+              <span class="skill-level" data-editable="true">Đã thực hành</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Đối chiếu tờ Proof / mẫu ký duyệt với <strong>Quạt màu Pantone &amp; Standard Color Book</strong> dưới buồng đèn chuẩn <code>ISO 3664 (D50 ~ 5000K, 2000 Lux)</code>; soi bon &amp; hạt tram bằng <strong>Kính lúp (Loupe)</strong>.</span>
+              <span class="skill-level" data-editable="true">Đã thực hành</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Nắm hệ quy chiếu dung sai màu <strong>GMI / ISO 12647-2</strong> (Offset: <code>C/M 1.45, Y 1.00, K 1.77</code>; màu pha <code>ΔE00 ≤ 1.5–2.0</code>) và <strong>ISO 12647-6 / Idealliance G7</strong> (Flexo: cân bằng xám <code>wΔCh ≤ 3.0</code>); tiếp cận máy đo độ bóng <strong>BYK-Gardner micro-gloss</strong> (<code>ISO 2813</code>).</span>
+              <span class="skill-level" data-editable="true">Nắm chuẩn áp dụng</span>
+            </div>
+          </div>
+
+          <div class="skill-tags">
+            <span class="tech-tag">X-Rite eXact (M0/M1)</span>
+            <span class="tech-tag">BYK micro-gloss 60°</span>
+            <span class="tech-tag">Pantone / D50 Booth</span>
+            <span class="tech-tag">GMI &amp; Idealliance G7</span>
+          </div>
+        </div>
+
+        <!-- Nhóm 2: Kiểm soát chất lượng IQC - IPQC - FQC -->
+        <div class="skill-group">
+          <div class="skill-group-head">
+            <h3 class="skill-group-title">
+              <span class="pillar-dot" style="background:#e6007e"></span>
+              <span data-lang="vi">Kiểm soát Chất lượng Đầu vào – Trong in – Thành phẩm</span>
+              <span data-lang="en">IQC, In-Process QA &amp; Finishing QC</span>
+            </h3>
+          </div>
+
+          <div class="skill-rows">
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>IQC Giấy &amp; Carton sóng (Y&amp;J Vina):</strong> Trực tiếp cắt mẫu quy chuẩn, cân định lượng và đo độ ẩm giấy (<strong>SanLei HT-904</strong>), độ nén cạnh/phẳng/kết dính <code>ECT, FCT, PAT</code> (<strong>DRK-113</strong>), độ bục <code>BST</code> (<strong>DRK-109</strong>); quét kiểm tra Barcode đạt <code>Grade A (4.0)</code>.</span>
+              <span class="skill-level" data-editable="true">Thực hành trực tiếp</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>QA In &amp; QC Cấn bế hộp giấy:</strong> Rà soát đồng bộ Phiếu SX – Kẽm – Tờ Proof; rút mẫu định kỳ (<code>30 ± 15 phút</code>, công thức <code>√n + 1</code> cho hàng tái bản); kiểm tra tờ bế &amp; khay <code>tray</code> khớp <strong>Maquette 100%</strong>, dựng hộp 3D kiểm gấp dán &amp; Final.</span>
+              <span class="skill-level" data-editable="true">Đã thực hành</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>Phương pháp QC Nhãn cuộn (MCC Label):</strong> Nắm quy trình thử bám dính mực UV/nhũ lạnh bằng băng keo <strong>3M 610/810 (Tape Test)</strong>, bóc kiểm vết bế trên đế mỏng (<code>Liner Check</code>), kiểm bước nhảy <code>Label gap 2–4 mm</code>, chiều ra nhãn và tách cờ lỗi (<code>Flag</code>).</span>
+              <span class="skill-level" data-editable="true">Nắm quy trình</span>
+            </div>
+          </div>
+
+          <div class="skill-tags">
+            <span class="tech-tag">DRK-113 (ECT/FCT)</span>
+            <span class="tech-tag">DRK-109 (BST)</span>
+            <span class="tech-tag">SanLei HT-904</span>
+            <span class="tech-tag">3M 610/810 Tape Test</span>
+            <span class="tech-tag">Maquette 100%</span>
+          </div>
+        </div>
+
+        <!-- Nhóm 3: Thiết bị In Offset, Flexo cuộn & Bế -->
+        <div class="skill-group">
+          <div class="skill-group-head">
+            <h3 class="skill-group-title">
+              <span class="pillar-dot" style="background:#059669"></span>
+              <span data-lang="vi">Thiết bị In Offset Tờ rời, In Nhãn Flexo &amp; Sau in</span>
+              <span data-lang="en">Sheetfed Offset, Inline Flexo &amp; Converting Equipment</span>
+            </h3>
+          </div>
+
+          <div class="skill-rows">
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>Thực hành Máy in Offset (Xưởng Khoa &amp; Y&amp;J):</strong> Đo khổ/độ dày giấy, vỗ giấy, chỉnh đầu bò – hút chân không – chân gà – cảm biến tờ đúp – tay kê, bấm &amp; tháo lắp kẽm, cấp mực máng, chỉnh phím mực và rửa lô trên máy <strong>Komori Enthrone 29</strong>; phụ máy dòng <strong>Komori Lithrone 28 / GL 40 (6 màu), Mitsubishi 5F / 3F4 (5 màu)</strong>.</span>
+              <span class="skill-level" data-editable="true">Thực hành phụ máy</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>Phụ trợ công đoạn Bế phẳng:</strong> Nhận khuôn bế, cắt dán chỉ bế theo độ dày giấy/sóng, hỗ trợ canh bon bế (dán keo da bò, tấm xi tăng áp) và vệ sinh bàn bế bằng Toluene.</span>
+              <span class="skill-level" data-editable="true">Đã thực hành</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true"><strong>Khảo sát Dây chuyền Nhãn cuộn (MCC Label):</strong> Nắm cấu tạo &amp; cơ chế kiểm soát lực căng Web Tension, Corona, Anilox (<code>LPI/BCM</code>), sấy UV/LED-UV, Inline <code>Rotary Screen</code>, <code>Cold Foil</code> trên máy <strong>Gallus Labelmaster 440</strong> và máy bế chia cuộn <strong>Brotech FS 520</strong> <em>(học qua quan sát hiện trường)</em>.</span>
+              <span class="skill-level" data-editable="true">Quan sát &amp; hiểu máy</span>
+            </div>
+          </div>
+
+          <div class="skill-tags">
+            <span class="tech-tag">Komori Enthrone 29</span>
+            <span class="tech-tag">Komori GL 40 / L28</span>
+            <span class="tech-tag">Mitsubishi 5F / 3F4</span>
+            <span class="tech-tag">Gallus Labelmaster 440</span>
+            <span class="tech-tag">Brotech FS 520</span>
+          </div>
+        </div>
+
+        <!-- Nhóm 4: Vật tư chuyên ngành, Phân tích lỗi & Lập lưu đồ -->
+        <div class="skill-group">
+          <div class="skill-group-head">
+            <h3 class="skill-group-title">
+              <span class="pillar-dot" style="background:#d97706"></span>
+              <span data-lang="vi">Vật liệu Bao bì – Nhãn, Phân tích Lỗi &amp; Lưu đồ Kỹ thuật</span>
+              <span data-lang="en">Substrates, Defect Analysis &amp; Process Flowcharting</span>
+            </h3>
+          </div>
+
+          <div class="skill-rows">
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Phân biệt cấu trúc &amp; ứng dụng <strong>9 nhóm vật liệu nhãn PSL/IML</strong> (decal giấy FSC, PP Clear, PP Silver đế giấy &amp; đế <code>rPET 23 µm</code>, màng PE, <code>IML PP 75 µm</code>), <strong>5 hệ Varnish UV</strong> và <strong>5 mã màu băng keo dán bản Flexo <code>tesa® Softprint 380 µm</code></strong> (Vàng – Đỏ – Tím – Xanh dương – Xanh lá).</span>
+              <span class="skill-level" data-editable="true">Nắm vững đặc tính</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Phân tích biểu hiện, nguyên nhân &amp; hướng xử lý <strong>15 lỗi in Offset – bồi – bế hộp giấy</strong> (khô nước <code>pH 4.8–5.5</code>, dư nước, lỗi ké, bóng ma, nhảy tay kê, bế lệch, bể chỉ...) và <strong>6 lỗi nhãn cuộn Flexo – Lụa</strong> (lé màu, loang mực, xước mặt, bít lụa, cấn dao bế, bụi bám).</span>
+              <span class="skill-level" data-editable="true">Tổng hợp thực tế</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-desc" data-editable="true">Thiết lập <strong>Lưu đồ quy trình (Flowchart)</strong> có chốt kiểm soát <code>Đạt / Không đạt</code>; tuân thủ nghiêm an toàn bảo hộ PPE, hóa chất (mực UV, Toluene, IPA) và 5S nhà máy.</span>
+              <span class="skill-level" data-editable="true">Thực hiện tốt</span>
+            </div>
+          </div>
+
+          <div class="skill-tags">
+            <span class="tech-tag">PSL &amp; IML Substrates</span>
+            <span class="tech-tag">5 UV OPV Systems</span>
+            <span class="tech-tag">tesa Softprint 5-Color</span>
+            <span class="tech-tag">QA Flowchart &amp; 5S</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 5: NỀN TẢNG HỌC VẤN & ĐÀO TẠO THỰC TẬP
+         =================================================================== -->
+    <section class="section" id="dao-tao">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 05 · HỌC VẤN &amp; ĐÀO TẠO</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Học phần Chuyên ngành &amp; Huấn luyện tại Doanh nghiệp</span>
+            <span data-lang="en">Academic Training &amp; Industrial Onboarding</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Kết hợp đào tạo thực hành tại Khoa In &amp; Truyền thông và huấn luyện thực tế tại Bình Dương</span>
+          <span data-lang="en">University pressroom modules and multinational plant safety/QA training</span>
+        </p>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div>
+            <h3 class="cert-title" data-editable="true">Kỹ sư Công nghệ Kỹ thuật In (Khóa 2023 – Nay)</h3>
+            <p class="cert-org" data-editable="true">Khoa In và Truyền thông — Trường Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE)</p>
+          </div>
+          <span class="cert-badge" data-editable="true">Sinh viên năm cuối</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3 class="cert-title" data-editable="true">Học phần Thực tập Chuyên ngành In 1 (Máy Offset Komori Enthrone 29)</h3>
+            <p class="cert-org" data-editable="true">GVHD: Thầy Trương Thế Trung — Hoàn thành quy trình 6 bước &amp; bài kiểm tra canh tay kê cuối kỳ</p>
+          </div>
+          <span class="cert-badge" data-editable="true">Đã hoàn thành</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3 class="cert-title" data-editable="true">Hướng dẫn Thực hành Đo kiểm IQC &amp; Kiểm soát Màu GMI tại Xưởng</h3>
+            <p class="cert-org" data-editable="true">Công ty TNHH Y&amp;J Vina (ISO 9001:2015 · Chứng nhận GMI · FSC) — Thuận An, Bình Dương</p>
+          </div>
+          <span class="cert-badge" data-editable="true">12 Tuần thực tế</span>
+        </div>
+
+        <div class="cert-card">
+          <div>
+            <h3 class="cert-title" data-editable="true">Đào tạo An toàn PPE, Hóa chất UV &amp; Quy trình Nhãn cuộn Chuẩn Quốc tế</h3>
+            <p class="cert-org" data-editable="true">Công ty TNHH Multi-Color Việt Nam – MCC Label (ISO 9001 · FSC · FDA · G7) — KCN VSIP 1</p>
+          </div>
+          <span class="cert-badge" data-editable="true">7 Tuần thực tế</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 6: KINH NGHIỆM THỰC TẬP (3 BÁO CÁO CHUẨN XÁC)
+         =================================================================== -->
+    <section class="section" id="kinh-nghiem">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 06 · KINH NGHIỆM THỰC TẬP</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Quá trình Thực tập Doanh nghiệp &amp; Thực hành Xưởng Khoa</span>
+            <span data-lang="en">Industrial Internships &amp; University Pressroom Practice</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Thông tin đơn vị, cán bộ hướng dẫn và công việc đối chiếu trực tiếp từ 3 báo cáo thực tập</span>
+          <span data-lang="en">Verified timelines, mentors, and responsibilities across three training phases</span>
+        </p>
+      </div>
+
+      <div class="timeline">
+        <!-- 1. MCC Label -->
+        <article class="timeline-item current">
+          <span class="timeline-dot"></span>
+          <div class="timeline-head">
+            <div>
+              <h3 class="timeline-role" data-editable="true">
+                <span data-lang="vi">Thực tập sinh Xưởng In — Công nghệ Nhãn cuộn Flexo &amp; Hệ thống Kiểm soát Chất lượng</span>
+                <span data-lang="en">Pressroom Intern — Narrow-Web Flexo Label Process &amp; Quality Control</span>
+              </h3>
+              <div class="timeline-company" data-editable="true">Công ty TNHH Multi-Color Việt Nam (MCC Label) · KCN VSIP 1, TP. Thuận An, Bình Dương</div>
+              <div style="font-size:0.8rem;color:#64748b;margin-top:0.15rem" data-editable="true">
+                Người hướng dẫn tại công ty: <strong>Anh Nguyễn Văn Quý</strong> · GVHD: <strong>ThS. Chế Quốc Long</strong> (Thứ 2 – Thứ 5 · 08h00 – 17h00)
+              </div>
+            </div>
+            <span class="timeline-date" data-editable="true">23/11/2026 – 07/01/2027 (7 Tuần)</span>
+          </div>
+          <ul class="timeline-list" data-editable="true">
+            <li>Quan sát hiện trường và phân tích quy trình vận hành dây chuyền máy in Flexo khổ hẹp trạm liên hoàn <strong>Gallus Labelmaster 440</strong> (8–10 trạm Direct Servo, sấy UV/LED-UV, tích hợp Inline <em>Rotary Screen</em>, ép nhũ lạnh <em>Cold Foil</em>, phủ <em>Varnish UV</em>, cán màng BOPP) và máy bế quay – chia cuộn – kiểm phẩm <strong>Brotech FS 520</strong>.</li>
+            <li>Tìm hiểu cách kiểm tra đồng bộ Lệnh sản xuất – Tờ Proof chuẩn G7 – Cuộn vật liệu (<code>PSL</code>, <code>IML</code>, đế màng <code>rPET 23 µm</code>), nguyên tắc phối hợp cặp thông số trục Anilox (<code>LPI/BCM</code>) và lựa chọn <strong>5 mã màu băng keo dán bản <code>tesa® Softprint 380 µm</code></strong> theo tính chất phần tử in.</li>
+            <li>Nắm bắt hệ thống kiểm soát chất lượng nhãn cuộn theo chuẩn <strong>ISO 12647-6 &amp; Idealliance G7</strong> (đo <code>X-Rite eXact</code>, buồng đèn <code>D50/D65/TL84</code>, thử băng keo <code>3M 610/810</code>, kiểm vết bế <code>Liner Check</code>, bước nhảy <code>Label gap 2–4 mm</code>, gắn cờ lỗi <code>Flag</code>); xây dựng bộ 4 lưu đồ quy trình kỹ thuật và phân tích 6 nhóm lỗi nhãn cuộn điển hình.</li>
+          </ul>
+        </article>
+
+        <!-- 2. Y&J Vina -->
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-head">
+            <div>
+              <h3 class="timeline-role" data-editable="true">
+                <span data-lang="vi">Thực tập sinh Kiểm soát Chất lượng (IQC / QA In / QC Bế) &amp; Phụ máy In Offset</span>
+                <span data-lang="en">Quality Control (IQC / Press QA / Post-press QC) &amp; Offset Press Intern</span>
+              </h3>
+              <div class="timeline-company" data-editable="true">Công ty TNHH Y&amp;J Vina · P. Thuận Giao, TP. Thuận An, Bình Dương</div>
+              <div style="font-size:0.8rem;color:#64748b;margin-top:0.15rem" data-editable="true">
+                Người hướng dẫn tại công ty: <strong>Anh Huỳnh Hữu Thông</strong> · GVHD: <strong>ThS. Chế Quốc Long</strong> (Thứ 2 – Thứ 6 · 07h00 – 16h00)
+              </div>
+            </div>
+            <span class="timeline-date" data-editable="true">13/07/2026 – 09/10/2026 (12 Tuần)</span>
+          </div>
+          <ul class="timeline-list" data-editable="true">
+            <li><strong>Kiểm soát nguyên liệu đầu vào (IQC):</strong> Trực tiếp lấy mẫu carton sóng/chipboard, cắt mẫu quy chuẩn và đo độ ẩm (<code>SanLei HT-904</code>), độ nén cạnh/phẳng/kết dính (<code>DRK-113</code>), độ bục (<code>DRK-109</code>), lập bảng checklist theo dõi dung sai <code>BST / FCT / ECT</code> và quét kiểm tra hạng mã vạch Barcode/Sticker đầu vào (<code>Grade A / 4.0</code>).</li>
+            <li><strong>QA In &amp; Phụ máy Offset nhiều màu:</strong> Làm việc trên khu vực máy <strong>Komori Lithrone 28 (6 màu), Komori GL 40 (6 màu), Mitsubishi 5F &amp; 3F4 (5 màu), Daiya 1 (2 màu)</strong>; phụ chuẩn bị dung môi vệ sinh, bột phun khô, bấm &amp; tháo lắp kẽm, vỗ giấy, múc mực; hỗ trợ QA đối chiếu tờ in thử với Proof/Artwork, đo kiểm <code>X-Rite eXact</code> theo chuẩn <strong>GMI</strong>, rút mẫu định kỳ (<code>30 ± 15 phút</code>; hàng tái bản <code>√n + 1</code>) và tham gia hỗ trợ dự án đo màu làm đường cơ tại công ty.</li>
+            <li><strong>Gia công Sau in &amp; FQC:</strong> Phụ chuẩn bị khuôn bế, gắn chỉ bế, canh bon bế; thực hiện QC công đoạn bế đối chiếu <strong>Maquette 100%</strong> (khổ trải, đường cấn/cắt, khay <code>tray</code>), kiểm tra cán màng, dựng hộp 3D kiểm tra gấp dán, kiểm hàng Final và tổng hợp 15 lỗi sản xuất thực tế.</li>
+          </ul>
+        </article>
+
+        <!-- 3. Xưởng Khoa HCMUTE -->
+        <article class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-head">
+            <div>
+              <h3 class="timeline-role" data-editable="true">
+                <span data-lang="vi">Sinh viên Thực hành Vận hành Máy in Offset Tờ rời (Thực tập Chuyên ngành In 1)</span>
+                <span data-lang="en">Sheetfed Offset Press Operation Trainee (Specialized Printing Practice 1)</span>
+              </h3>
+              <div class="timeline-company" data-editable="true">Xưởng Thực hành Khoa In và Truyền thông — Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCMUTE)</div>
+              <div style="font-size:0.8rem;color:#64748b;margin-top:0.15rem" data-editable="true">
+                Giảng viên hướng dẫn: <strong>Thầy Trương Thế Trung</strong> · Thiết bị: <strong>Komori Enthrone 29</strong>
+              </div>
+            </div>
+            <span class="timeline-date" data-editable="true">Năm học 2025 – 2026</span>
+          </div>
+          <ul class="timeline-list" data-editable="true">
+            <li>Thực hành trọn vẹn quy trình chuẩn bị vật liệu và cấp giấy trên máy <strong>Komori Enthrone 29</strong>: đo khổ &amp; độ dày giấy, vỗ giấy, chỉnh đầu bò – bộ hút chân không – chân gà – cảm biến tờ đúp – tay kê đầu và tay kê cạnh.</li>
+            <li>Thực hành khuấy &amp; dàn mực máng, chỉnh phím mực đồng bộ 4 đơn vị, cân bằng mực – nước, bấm bản kẽm – tháo lắp bản kẽm và quy trình 5 bước vệ sinh an toàn máng mực, ống cao su, ống bản.</li>
+            <li>Hoàn thành bài kiểm tra thực hành cuối kỳ: khắc phục lỗi dơ lô cao su từ tờ in đầu sang tờ in cuối sạch nét, và tính toán hiệu chỉnh tay kê dịch chuyển vị trí hình ảnh chính xác <code>5 mm</code> &amp; cân lệch hai bên <code>1 mm</code>.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 7: HẠNG MỤC THỰC HÀNH & MINH CHỨNG BÁO CÁO TIÊU BIỂU (CAR)
+         (100% trích từ 3 báo cáo thực tế, có ảnh thật & đã che tên đối tác)
+         =================================================================== -->
+    <section class="section" id="minh-chung">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 07 · HẠNG MỤC THỰC HÀNH TIÊU BIỂU (CẤU TRÚC C-A-R)</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Minh chứng Thực hành &amp; Hồ sơ Kỹ thuật Thực tế</span>
+            <span data-lang="en">Practical Work &amp; Anonymized Report Evidence (C-A-R)</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Tổng hợp từ công việc thực tế tại Y&amp;J Vina, MCC Label và Xưởng Khoa (nhấp vào ảnh để phóng to)</span>
+          <span data-lang="en">Real tasks and diagrams from internship reports (click images to enlarge)</span>
+        </p>
+      </div>
+
+      <div class="car-grid">
+        <!-- Thẻ CAR 1: IQC Carton sóng tại Y&J Vina -->
+        <article class="car-card">
+          <div class="car-top">
+            <div class="car-badges">
+              <span class="car-category">IQC Testing · Y&amp;J Vina</span>
+              <span class="car-confidential">🔒 Đã ẩn tên Nhà cung cấp</span>
+            </div>
+            <h3 class="car-title" data-editable="true">Đo kiểm Cơ lý Giấy Carton Sóng Đầu vào (BST, ECT, FCT, Độ ẩm)</h3>
+          </div>
+          <div class="car-body">
+            <div class="car-row">
+              <span class="car-label ctx">Bối cảnh</span>
+              <div class="car-text" data-editable="true">Các lô giấy carton sóng và chipboard nhập kho tại Y&amp;J Vina cần được kiểm soát định lượng, độ ẩm, độ bền bục và độ nén trước khi đưa vào bồi – bế hộp bao bì xuất khẩu.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label act">Hành động</span>
+              <div class="car-text" data-editable="true">Lấy ngẫu nhiên 3–6 mẫu/pallet, kiểm ngoại quan &amp; mùi keo, đo độ ẩm bằng máy <strong>SanLei HT-904</strong>; dùng máy cắt mẫu chuẩn (<code>10×10 cm</code> đo độ bục <code>BST</code> trên <strong>DRK-109</strong>; <code>10×2.5 cm</code> đo nén cạnh <code>ECT</code> &amp; tròn <code>Ø6.5 cm</code> đo nén phẳng <code>FCT</code> trên <strong>DRK-113</strong>) và nhập dữ liệu vào bảng theo dõi dung sai.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label res">Kết quả</span>
+              <div class="car-text" data-editable="true">Thực hiện thành thạo quy trình 9 bước IQC giấy đầu vào, lập các bảng dữ liệu theo dõi <code>BST / FCT / ECT</code> đối chiếu giới hạn trên – dưới (Upper/Lower Tolerance) phục vụ quyết định nhập kho hoặc cảnh báo lô lệch chuẩn.</div>
+            </div>
+          </div>
+          <div class="car-evidence">
+            <div class="evidence-caption">
+              <span>Minh chứng: Bảng quy trình IQC &amp; Nhật ký đo BST (đã che tên NCC)</span>
+              <span>🔍 Nhấp để xem rõ</span>
+            </div>
+            <div class="evidence-thumbs">
+              <div class="evidence-img-wrap contain" data-lightbox-src="./assets/ynj_bst_redacted.png" data-lightbox-caption="Bảng ghi nhận số liệu đo độ bục BST thực tế tại Y&J Vina (Đã ẩn tên Nhà cung cấp theo quy định bảo mật)">
+                <img src="./assets/ynj_bst_redacted.png" alt="Bảng đo độ bục BST đã ẩn tên nhà cung cấp" />
+              </div>
+              <div class="evidence-img-wrap contain" data-lightbox-src="./assets/ynj_iqc_process.png" data-lightbox-caption="Bảng tổng hợp quy trình 9 bước QA kiểm tra cơ lý giấy đầu vào (BST, ECT, FCT, PAT)">
+                <img src="./assets/ynj_iqc_process.png" alt="Quy trình QA kiểm tra giấy đầu vào" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Thẻ CAR 2: Khảo sát & Lập quy trình Flexo tại MCC Label -->
+        <article class="car-card">
+          <div class="car-top">
+            <div class="car-badges">
+              <span class="car-category">Process &amp; QA Flowchart · MCC Label</span>
+              <span class="car-confidential">🔒 Sơ đồ kỹ thuật tự tổng hợp</span>
+            </div>
+            <h3 class="car-title" data-editable="true">Hệ thống hóa Quy trình In Nhãn Flexo Liên hoàn &amp; Hệ Băng keo Dán bản 5 Mã màu</h3>
+          </div>
+          <div class="car-body">
+            <div class="car-row">
+              <span class="car-label ctx">Bối cảnh</span>
+              <div class="car-text" data-editable="true">Dây chuyền nhãn cuộn tại MCC Label tích hợp nhiều công đoạn Inline (Flexo UV, In lụa, Cold Foil, Varnish UV, bế demi) trên 9 nhóm vật liệu PSL/IML với yêu cầu dung sai màu G7 (<code>ΔE00 ≤ 1.5–2.0</code>) và chồng màu <code>±0.10–0.15 mm</code>.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label act">Hành động</span>
+              <div class="car-text" data-editable="true">Khảo sát thực tế tại khu vực máy <strong>Gallus Labelmaster 440</strong> và <strong>Brotech FS 520</strong>; phân tích nguyên tắc chọn 5 mã màu keo dán bản <code>tesa® Softprint 380 µm</code>, thông số Anilox và xây dựng hệ thống lưu đồ quy trình có các nút kiểm soát chất lượng trung gian.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label res">Kết quả</span>
+              <div class="car-text" data-editable="true">Hoàn thiện bộ 4 lưu đồ kỹ thuật chuẩn hóa (Chế bản – In Flexo – Gia công Inline – Bế chia cuộn), phân định rõ chốt kiểm duyệt của Supervisor/Thợ in và QC kiểm hàng, cùng hồ sơ phân tích 6 lỗi nhãn cuộn điển hình.</div>
+            </div>
+          </div>
+          <div class="car-evidence">
+            <div class="evidence-caption">
+              <span>Minh chứng: Sơ đồ 5 mã màu keo dán bản Flexo &amp; Lưu đồ kiểm soát in</span>
+              <span>🔍 Nhấp để xem rõ</span>
+            </div>
+            <div class="evidence-thumbs">
+              <div class="evidence-img-wrap contain" data-lightbox-src="./assets/mcc_mounting_tape.png" data-lightbox-caption="Sơ đồ cấu trúc hệ dán bản & phân loại 5 mã màu băng keo dán bản Flexo tesa Softprint (380 µm)">
+                <img src="./assets/mcc_mounting_tape.png" alt="Phân loại 5 màu băng keo dán bản Flexo" />
+              </div>
+              <div class="evidence-img-wrap contain" data-lightbox-src="./assets/mcc_flexo_flowchart.png" data-lightbox-caption="Lưu đồ quy trình vận hành và chốt kiểm soát chất lượng in nhãn Flexo cuộn liên hoàn">
+                <img src="./assets/mcc_flexo_flowchart.png" alt="Lưu đồ vận hành và kiểm soát in Flexo" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Thẻ CAR 3: Thực hành Vận hành Komori Enthrone 29 tại Xưởng Khoa -->
+        <article class="car-card">
+          <div class="car-top">
+            <div class="car-badges">
+              <span class="car-category">Offset Press Practice · HCMUTE</span>
+              <span class="car-confidential">📸 Ảnh thực hành cá nhân</span>
+            </div>
+            <h3 class="car-title" data-editable="true">Thiết lập Cấp giấy, Lắp Bản kẽm &amp; Hiệu chỉnh Tay kê trên Máy Komori Enthrone 29</h3>
+          </div>
+          <div class="car-body">
+            <div class="car-row">
+              <span class="car-label ctx">Bối cảnh</span>
+              <div class="car-text" data-editable="true">Học phần Thực tập Chuyên ngành In 1 yêu cầu sinh viên nắm vững thao tác chuẩn bị vật tư, vận hành an toàn máy in Offset tờ rời và xử lý sai lệch vị trí hình in trong bài kiểm tra cuối kỳ.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label act">Hành động</span>
+              <div class="car-text" data-editable="true">Trực tiếp đo khổ giấy, vỗ giấy, chỉnh đầu bò – hút chân không – cảm biến tờ đúp – tay kê; bấm &amp; lắp bản kẽm, dàn mực máng, chỉnh phím mực trên máy <strong>Komori Enthrone 29</strong>; lau xử lý lô cao su và tính toán chỉnh ngược hướng tay kê theo độ lệch yêu cầu.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label res">Kết quả</span>
+              <div class="car-text" data-editable="true">Khắc phục sạch lỗi bẩn lô cao su từ tờ in đầu sang tờ in cuối; hoàn thành bài tập hiệu chỉnh tay kê dịch hình ảnh chính xác <strong>5 mm</strong> và cân chỉnh độ lệch hai bên <strong>1 mm</strong> (tay kê đầu trái <code>7 mm</code>, phải <code>5.5 mm</code>) đúng quy trình an toàn.</div>
+            </div>
+          </div>
+          <div class="car-evidence">
+            <div class="evidence-caption">
+              <span>Minh chứng: Hình ảnh cá nhân thực hành trên máy Komori Enthrone 29</span>
+              <span>🔍 Nhấp để xem rõ</span>
+            </div>
+            <div class="evidence-thumbs">
+              <div class="evidence-img-wrap" data-lightbox-src="./assets/workshop_komori.jpg" data-lightbox-caption="Thực hành điều chỉnh cụm cấp giấy / đầu bò trên máy in Offset Komori Enthrone 29 tại Xưởng Khoa HCMUTE">
+                <img src="./assets/workshop_komori.jpg" alt="Vũ Văn Công thực hành trên máy Komori Enthrone 29" />
+              </div>
+              <div class="evidence-img-wrap" data-lightbox-src="./assets/workshop_plate.jpg" data-lightbox-caption="Thực hành định vị và bấm bản kẽm trước khi lắp lên đơn vị in">
+                <img src="./assets/workshop_plate.jpg" alt="Vũ Văn Công thực hành bấm bản kẽm" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Thẻ CAR 4: QA In Offset GMI & QC Cấn bế tại Y&J Vina -->
+        <article class="car-card">
+          <div class="car-top">
+            <div class="car-badges">
+              <span class="car-category">GMI Print QA &amp; Post-Press · Y&amp;J Vina</span>
+              <span class="car-confidential">🔒 Lưu đồ quy trình QA</span>
+            </div>
+            <h3 class="car-title" data-editable="true">Kiểm soát Chất lượng Bài in Offset theo Chuẩn GMI &amp; QC Công đoạn Cấn bế</h3>
+          </div>
+          <div class="car-body">
+            <div class="car-row">
+              <span class="car-label ctx">Bối cảnh</span>
+              <div class="car-text" data-editable="true">Các đơn hàng hộp giấy quốc tế tại Y&amp;J Vina trải qua nhiều công đoạn từ in Offset 5–6 màu đến cán màng, bồi sóng, cấn bế và gấp dán, đòi hỏi kiểm soát đồng bộ để ngăn lỗi lọt sang khâu thành phẩm.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label act">Hành động</span>
+              <div class="car-text" data-editable="true">Hỗ trợ QA đối chiếu tờ in đầu với Artwork/Proof, ghi nhận thông số <code>X-Rite eXact</code> (<code>ΔE00, Density CMYK</code> theo chuẩn GMI), theo dõi rút mẫu định kỳ (<code>30 ± 15 phút</code>; hàng tái bản <code>√n + 1</code>); kiểm tra sản phẩm bế khớp <strong>Maquette 100%</strong> và dựng thử hộp 3D.</div>
+            </div>
+            <div class="car-row">
+              <span class="car-label res">Kết quả</span>
+              <div class="car-text" data-editable="true">Nắm vững quy trình 10 bước QA kiểm soát bài in và 6 bước kiểm tra sản phẩm bế; tổng hợp hồ sơ nhận diện nguyên nhân – cách xử lý cho <strong>15 dạng lỗi thực tế</strong> từ phòng in đến khâu bồi, cán màng, cấn bế.</div>
+            </div>
+          </div>
+          <div class="car-evidence">
+            <div class="evidence-caption">
+              <span>Minh chứng: Lưu đồ quy trình kiểm soát chất lượng bài in tại Y&amp;J Vina</span>
+              <span>🔍 Nhấp để xem rõ</span>
+            </div>
+            <div class="evidence-thumbs single">
+              <div class="evidence-img-wrap contain" data-lightbox-src="./assets/ynj_qa_flowchart.png" data-lightbox-caption="Lưu đồ quy trình QA kiểm soát chất lượng bài in từ nhận phiếu sản xuất đến lưu hồ sơ tại Y&J Vina">
+                <img src="./assets/ynj_qa_flowchart.png" alt="Lưu đồ kiểm soát chất lượng in tại Y&J Vina" />
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 8: TIẾN TRÌNH THỰC TẬP THEO TUẦN (MCC 23/11-07/01 & Y&J 13/07-09/10)
+         =================================================================== -->
+    <section class="section" id="tien-trinh">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 08 · TIẾN TRÌNH THỰC TẬP THEO TUẦN</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Nhật ký Tiến trình Học tập qua các Kỳ Thực tập</span>
+            <span data-lang="en">Weekly Internship Progression</span>
+          </h2>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Lọc kỳ thực tập">
+          <button type="button" class="filter-tab active" data-filter="all">Tất cả (19 tuần)</button>
+          <button type="button" class="filter-tab" data-filter="mcc">MCC Label (23/11 – 07/01)</button>
+          <button type="button" class="filter-tab" data-filter="yj">Y&amp;J Vina (13/07 – 09/10)</button>
+        </div>
+      </div>
+
+      <!-- KỲ 2: MCC LABEL (23/11/2026 - 07/01/2027 · 7 Tuần) -->
+      <div class="progress-phase" data-company="mcc">
+        <div class="phase-banner">
+          <h3 data-editable="true">Đợt 2: Công ty TNHH Multi-Color Việt Nam (MCC Label) — Nhãn cuộn Flexo &amp; Kiểm soát Chất lượng</h3>
+          <span class="phase-period" data-editable="true">23/11/2026 – 07/01/2027 · 7 Tuần (VSIP 1, Bình Dương)</span>
+        </div>
+
+        <div class="weeks-grid">
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 1–2 (23/11 – 06/12)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">An toàn PPE, Sơ đồ Xưởng &amp; Thiết bị</h4>
+            <p class="week-desc" data-editable="true">Học quy định an toàn hóa chất UV/5S, sơ đồ dòng chảy 1 chiều và tìm hiểu thông số máy Gallus Labelmaster 440, Brotech FS 520.</p>
+          </div>
+
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 3–4 (07/12 – 20/12)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Vật liệu PSL/IML, Varnish UV &amp; Keo dán bản</h4>
+            <p class="week-desc" data-editable="true">Khảo sát 9 nhóm vật liệu nhãn, 5 hệ Varnish UV, quy trình chế bản Photopolymer và phân loại 5 mã màu keo tesa® Softprint 380 µm.</p>
+          </div>
+
+          <div class="week-card active-week">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 5–6 (21/12 – 03/01)</span>
+              <span class="week-status ongoing">Đang thực hiện</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Tiêu chuẩn G7, QC Chia cuộn &amp; 6 Nhóm lỗi</h4>
+            <p class="week-desc" data-editable="true">Theo dõi kiểm màu X-Rite eXact (G7), Tape Test 3M, Liner Check, gắn cờ Flag và phân tích 6 lỗi (lé, loang mực, xước, bít lụa, cấn bế, bụi).</p>
+          </div>
+
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 7 (04/01 – 07/01)</span>
+              <span class="week-status upcoming">Hoàn thiện</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Chuẩn hóa Lưu đồ &amp; Nghiệm thu Báo cáo</h4>
+            <p class="week-desc" data-editable="true">Hoàn tất bộ 4 lưu đồ quy trình sản xuất – QC, rà soát số liệu báo cáo cùng anh Nguyễn Văn Quý và nộp báo cáo về Khoa.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- KỲ 1: Y&J VINA (13/07/2026 - 09/10/2026 · 12 Tuần) -->
+      <div class="progress-phase" data-company="yj">
+        <div class="phase-banner">
+          <h3 data-editable="true">Đợt 1: Công ty TNHH Y&amp;J Vina — Bao bì Hộp giấy Offset, Đo kiểm IQC &amp; Kiểm soát Chất lượng GMI</h3>
+          <span class="phase-period" data-editable="true">13/07/2026 – 09/10/2026 · 12 Tuần (Thuận An, Bình Dương)</span>
+        </div>
+
+        <div class="weeks-grid">
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 1–3 (13/07 – 02/08)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Phụ máy Offset &amp; Chuẩn bị Vật tư</h4>
+            <p class="week-desc" data-editable="true">Làm quen hệ thống máy Komori (L28, GL 40) &amp; Mitsubishi (5F, 3F4); chuẩn bị dung môi vệ sinh, bột khô, bấm/lắp kẽm, vỗ giấy, cấp mực.</p>
+          </div>
+
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 4–6 (03/08 – 23/08)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Đo kiểm IQC Giấy Carton &amp; Barcode</h4>
+            <p class="week-desc" data-editable="true">Thực hành cắt mẫu, đo độ ẩm (HT-904), độ nén ECT/FCT (DRK-113), độ bục BST (DRK-109), quét Barcode và lập bảng checklist IQC.</p>
+          </div>
+
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 7–9 (24/08 – 13/09)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Kiểm soát Màu GMI &amp; Hàng Tái bản</h4>
+            <p class="week-desc" data-editable="true">Hỗ trợ QA duyệt tờ in thử với Proof, đo X-Rite eXact theo dung sai GMI, rút mẫu định kỳ 30±15 phút và kiểm hàng tái bản (√n+1).</p>
+          </div>
+
+          <div class="week-card">
+            <div class="week-num">
+              <span data-editable="true">TUẦN 10–12 (14/09 – 09/10)</span>
+              <span class="week-status">Hoàn thành</span>
+            </div>
+            <h4 class="week-title" data-editable="true">Phụ Bế, QC Sau in &amp; Đề xuất Cải tiến</h4>
+            <p class="week-desc" data-editable="true">Phụ dán chỉ/canh bon bế, kiểm tra Maquette 100%, kiểm gấp dán 3D &amp; Final; tổng hợp 15 lỗi sản xuất và viết đề xuất cải tiến công ty.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 9: NĂNG LỰC & KPI + TỰ NHÌN NHẬN HẠN CHẾ & ĐỀ XUẤT CẢI TIẾN
+         =================================================================== -->
+    <section class="section" id="kpi">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 09 · ĐỐI CHIẾU NĂNG LỰC, PHẢN TƯ &amp; ĐỀ XUẤT</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Khung Năng lực Thực tập (KPI) &amp; Góc nhìn Cải tiến</span>
+            <span data-lang="en">Competency Matrix, Honest Reflections &amp; QA Proposals</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Tổng hợp trung thực từ kết quả đạt được, các điểm chưa hoàn thiện và đề xuất thực tế trong báo cáo</span>
+          <span data-lang="en">Synthesized from report sections 9.1 (Outcomes), 9.2 (Gaps) &amp; 9.3 (Proposals)</span>
+        </p>
+      </div>
+
+      <div class="kpi-table-wrap">
+        <table class="kpi-table">
+          <thead>
+            <tr>
+              <th>Mã</th>
+              <th>Nhóm năng lực thực tập</th>
+              <th>Minh chứng công việc &amp; chỉ số thực hiện</th>
+              <th>Mức tự đánh giá</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="kpi-code">KPI-01</span></td>
+              <td data-editable="true"><strong>Đo kiểm cơ lý nguyên liệu đầu vào (IQC)</strong></td>
+              <td data-editable="true">Trực tiếp thao tác thành thạo bộ thiết bị <code>SanLei HT-904</code>, <code>DRK-113</code>, <code>DRK-109</code> và máy quét Barcode (chuẩn <code>4.0</code>); lập bảng checklist theo dõi <code>BST / FCT / ECT</code> tại Y&amp;J Vina.</td>
+              <td><span class="kpi-pass" data-editable="true">Đạt tốt</span></td>
+            </tr>
+            <tr>
+              <td><span class="kpi-code">KPI-02</span></td>
+              <td data-editable="true"><strong>Đo kiểm màu quang phổ &amp; Tiêu chuẩn GMI / G7</strong></td>
+              <td data-editable="true">Sử dụng được máy <code>X-Rite eXact</code> (<code>M0/M1, D50/2°</code>) kiểm tra <code>Density CMYK</code> và <code>ΔE00</code>; nắm rõ bảng dung sai Proof vs. Sản lượng cho cả Offset (GMI) và Flexo (Idealliance G7).</td>
+              <td><span class="kpi-pass" data-editable="true">Đạt yêu cầu</span></td>
+            </tr>
+            <tr>
+              <td><span class="kpi-code">KPI-03</span></td>
+              <td data-editable="true"><strong>Kiểm soát quá trình (IPQC), Sau in &amp; Phân tích lỗi</strong></td>
+              <td data-editable="true">Thực hiện kiểm tra theo Maquette 100%, gấp dán 3D, rút mẫu định kỳ; lập lưu đồ quy trình và phân tích nguyên nhân – khắc phục cho 15 lỗi hộp giấy Offset &amp; 6 lỗi nhãn cuộn Flexo.</td>
+              <td><span class="kpi-pass" data-editable="true">Đạt tốt</span></td>
+            </tr>
+            <tr>
+              <td><span class="kpi-code">KPI-04</span></td>
+              <td data-editable="true"><strong>Thao tác hỗ trợ vận hành thiết bị In &amp; Bế</strong></td>
+              <td data-editable="true">Hoàn thành bài kiểm tra canh chỉnh tay kê (<code>5 mm</code> &amp; lệch <code>1 mm</code>) trên máy <code>Komori Enthrone 29</code>; phụ cấp vật tư, bấm/lắp kẽm, gắn chỉ bế và vệ sinh máy tại xưởng.</td>
+              <td><span class="kpi-pass" data-editable="true">Đạt cơ bản</span></td>
+            </tr>
+            <tr>
+              <td><span class="kpi-code">KPI-05</span></td>
+              <td data-editable="true"><strong>An toàn lao động, Bảo mật &amp; Tác phong 5S</strong></td>
+              <td data-editable="true">Tuân thủ nghiêm bảo hộ PPE, an toàn hóa chất (mực UV, Toluene, IPA), xử lý hủy tờ in bảo mật đúng quy định và đảm bảo 0 sự cố mất an toàn suốt 2 kỳ thực tập.</td>
+              <td><span class="kpi-pass" data-editable="true">Tốt</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 2 Hộp Phản tư trung thực (Mục 9.2) & Đề xuất thực tế (Mục 9.3) trích từ báo cáo -->
+      <div class="reflection-grid">
+        <div class="reflection-card honest">
+          <h3 data-editable="true">🔍 Tự nhìn nhận các điểm cần tiếp tục hoàn thiện (Mục 9.2 Báo cáo)</h3>
+          <ul data-editable="true">
+            <li><strong>Độ thuần thục thao tác đứng máy:</strong> Ở máy Offset, thao tác lên mực, thay kẽm vẫn cần rèn thêm để gọn sạch hơn và chưa tự chủ hoàn toàn việc cân chỉnh mực – nước khi gặp sự cố khó (Ghosting, nhảy tay kê); ở dây chuyền Flexo tốc độ cao tại MCC Label mới dừng ở quan sát, ghi chép thông số chứ chưa trực tiếp đứng máy.</li>
+            <li><strong>Cảm quan mắt thường với lệch màu nhỏ:</strong> Kỹ năng ước lượng bằng mắt đối với các sai biệt màu vi mô hoặc dự đoán biến đổi màu Pantone trên nền màng trong suốt / PP mạ bạc vẫn cần tích lũy thêm kinh nghiệm thực chiến.</li>
+            <li><strong>Ranh giới lỗi ngoại quan nhỏ:</strong> Việc quyết định Pass/Fail cho các khuyết tật ngoại quan rất nhỏ vẫn cần đối chiếu kỹ với <strong>Bộ mẫu giới hạn (Limit Sample)</strong> và tham khảo Supervisor QC.</li>
+          </ul>
+        </div>
+
+        <div class="reflection-card proposal">
+          <h3 data-editable="true">💡 Đề xuất cải tiến thực tế đã ghi nhận trong kỳ thực tập (Mục 9.3 Báo cáo)</h3>
+          <ul data-editable="true">
+            <li><strong>Chuẩn hóa Tờ Proof in kỹ thuật số cho mọi đơn hàng Offset:</strong> Đề xuất bắt buộc xuất tờ Digital Proof làm chuẩn đối chiếu màu vật lý thống nhất giữa Chế bản – Thợ in – QA và Khách hàng (thay vì xem màu trên màn hình máy tính dễ sai lệch), giúp rút ngắn thời gian canh bài và giảm số lần chạy thử.</li>
+            <li><strong>Định hướng hỗ trợ quét màu tự động:</strong> Giảm thời gian đo từng điểm thủ công bằng máy cầm tay khi canh chỉnh các phím mực trên máy in nhiều màu.</li>
+            <li><strong>Cải thiện thông gió &amp; hút hơi dung môi phòng in:</strong> Đề xuất tăng cường hút – thải khí cục bộ tại khu vực máy in phát sinh nhiều hơi cồn làm ẩm và dung môi vệ sinh (Toluene/IPA) nhằm bảo vệ sức khỏe đường hô hấp và giữ sự tập trung cho thợ vận hành.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 10: GIẢNG VIÊN & CÁN BỘ HƯỚNG DẪN THỰC TẬP
+         =================================================================== -->
+    <section class="section" id="chung-thuc">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 10 · NGƯỜI HƯỚNG DẪN &amp; ĐÁNH GIÁ</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Giảng viên &amp; Cán bộ Hướng dẫn Thực tập</span>
+            <span data-lang="en">Academic Advisors &amp; Industrial Supervisors</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Thông tin người hướng dẫn chính thức (trích dẫn nhận xét sẽ được cập nhật nguyên văn sau khi hoàn tất chấm phiếu đánh giá)</span>
+          <span data-lang="en">Official supervisors and faculty advisors across internships</span>
+        </p>
+      </div>
+
+      <div class="quotes-grid">
+        <div class="quote-card">
+          <p class="quote-text" data-editable="true">
+            “[Cập nhật nguyên văn lời nhận xét từ Phiếu đánh giá thực tập của Doanh nghiệp sau khi được phép trích dẫn theo Mục 6.2 Sổ tay Thực tập]. Em xin trân trọng cảm ơn sự chỉ dẫn tận tình của các anh phụ trách và tập thể anh/chị xưởng in – phòng QA/QC trong suốt thời gian thực tập.”
+          </p>
+          <div class="quote-author" data-editable="true">Anh Nguyễn Văn Quý (MCC Label) &amp; Anh Huỳnh Hữu Thông (Y&amp;J Vina)</div>
+          <div class="quote-role" data-editable="true">Cán bộ Phụ trách Hướng dẫn Thực tập tại Doanh nghiệp (TP. Thuận An, Bình Dương)</div>
+        </div>
+
+        <div class="quote-card">
+          <p class="quote-text" data-editable="true">
+            “[Cập nhật nguyên văn nhận xét của Giảng viên hướng dẫn sau khi chấm Báo cáo Thực tập Tốt nghiệp]. Em xin gửi lời cảm ơn chân thành đến Quý Thầy Khoa In và Truyền thông đã trang bị nền tảng kiến thức, kỹ năng thực hành xưởng và định hướng phương pháp thực tập tại doanh nghiệp.”
+          </p>
+          <div class="quote-author" data-editable="true">ThS. Chế Quốc Long &amp; Thầy Trương Thế Trung</div>
+          <div class="quote-role" data-editable="true">Giảng viên Hướng dẫn — Khoa In và Truyền thông, Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCMUTE)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MỤC 11: TÀI LIỆU TẢI VỀ & MÃ QR CHIA SẺ PORTFOLIO
+         =================================================================== -->
+    <section class="section" id="tai-lieu">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">MỤC 11 · HỒ SƠ ĐÍNH KÈM &amp; MÃ QR</span>
+          <h2 class="section-title">
+            <span data-lang="vi">Tài liệu Tải về &amp; Mã QR Portfolio</span>
+            <span data-lang="en">Downloadable Documents &amp; Portfolio QR Code</span>
+          </h2>
+        </div>
+        <p class="section-subtitle">
+          <span data-lang="vi">Tải trực tiếp CV, Hồ sơ thực hành xưởng trường và tạo mã QR gắn lên bìa Báo cáo thực tập</span>
+          <span data-lang="en">Direct PDF downloads and scannable QR code generator for CV &amp; report cover</span>
+        </p>
+      </div>
+
+      <div class="downloads-qr-grid">
+        <div class="doc-list">
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4 data-editable="true">📄 CV Cá nhân — Vũ Văn Công (23147003)</h4>
+              <p data-editable="true">Bản PDF tóm tắt thông tin học vấn, kỹ năng và kinh nghiệm thực tập</p>
+            </div>
+            <a class="btn btn-primary" href="./CV_Vũ Văn Công_23147003.pdf" download>Tải CV (PDF)</a>
+          </div>
+
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4 data-editable="true">📘 Hồ sơ Thực tập Chuyên ngành In 1 tại Xưởng Khoa (PDF)</h4>
+              <p data-editable="true">Quy trình vận hành, xử lý lỗi &amp; hình ảnh thực hành trên máy Komori Enthrone 29</p>
+            </div>
+            <a class="btn btn-primary" style="background:#0369a1" href="./báo cáo thực tập tại xưởng của khoa.pdf" download>Tải Báo cáo Xưởng</a>
+          </div>
+
+          <div class="doc-card">
+            <div class="doc-info">
+              <h4 data-editable="true">🖨️ Xuất trang Portfolio này thành file PDF (Chuẩn khổ A4)</h4>
+              <p data-editable="true">Tự động dàn trang gọn đẹp để nộp kèm Báo cáo Thực tập Tốt nghiệp (Y&amp;J Vina &amp; MCC Label)</p>
+            </div>
+            <button type="button" class="btn btn-primary" style="background:#0f172a" data-action="print">Xuất PDF</button>
+          </div>
+        </div>
+
+        <div class="qr-panel">
+          <div class="qr-box" id="qrContainer" aria-label="Mã QR Portfolio"></div>
+          <strong style="font-size:0.9rem;color:#0f172a" data-editable="true">Mã QR trỏ tới Portfolio trực tuyến</strong>
+          <span style="font-size:0.78rem;color:#64748b;margin-top:0.15rem">
+            Nhập link GitHub Pages của bạn để tự động tạo mã QR in lên CV &amp; Bìa báo cáo:
+          </span>
+          <div class="qr-input-group">
+            <input type="text" id="qrUrlInput" value="https://cong1142005-sys.github.io/portfolio/" aria-label="URL Portfolio để tạo mã QR" />
+            <button type="button" class="btn-mini save" id="btnGenQr">Tạo QR</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox phóng to ảnh minh chứng -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh minh chứng">
+    <button type="button" class="lightbox-close" id="lightboxClose">✕ Đóng (Esc)</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>VŨ VĂN CÔNG (23147003)</strong> · Khoa In và Truyền thông — Trường ĐH Sư phạm Kỹ thuật TP.HCM (HCMUTE)
+      </div>
+      <div>
+        Thực tập tại Y&amp;J Vina &amp; MCC Label · Định hướng: QA/QC · Color Specialist · R&amp;D &amp; Packaging
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
